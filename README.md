@@ -14,11 +14,11 @@ x install tuios
 
 ## Code insight
 
-Total: **1,025,713** lines of code across **5540** files in the top 5 languages.
+Total: **1,025,818** lines of code across **5541** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 968,617 | 234,271 | 85,020 | 5236 |
+| Go | 968,722 | 234,314 | 85,026 | 5237 |
 | Json | 40,547 | 0 | 0 | 170 |
 | Sh | 3,575 | 1,298 | 413 | 54 |
 | Lua | 2,998 | 489 | 172 | 4 |
@@ -38,22 +38,22 @@ Total: **1,025,713** lines of code across **5540** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,846 · **Forks**: 348 · **Open issues**: 411 · **Contributors**: 81
+- **Stars**: 6,856 · **Forks**: 349 · **Open issues**: 413 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 1761 · **Open PRs**: 76 · **Closed issues**: 371 · **Open issues**: 40 · **Commits**: 7455
+- **Releases**: 58 · **Merged PRs**: 1766 · **Open PRs**: 90 · **Closed issues**: 371 · **Open issues**: 42 · **Commits**: 7462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 5 | 788 | 76 | 97 | 35 | 1710 |
-| last60d | 2026-09-29 | 18 | 1649 | 76 | 250 | 37 | 4447 |
-| 90d | 2026-08-30 | 19 | 1706 | 76 | 305 | 39 | 5561 |
-| last180d | 2026-06-01 | 19 | 1745 | 76 | 311 | 39 | 6687 |
-| 360d | 2025-12-03 | 27 | 1751 | 76 | 335 | 39 | 6934 |
-| last720d | 2024-12-08 | 58 | 1761 | 76 | 371 | 40 | 7455 |
+| 30d | 2026-10-30 | 5 | 773 | 90 | 89 | 37 | 1717 |
+| last60d | 2026-09-30 | 17 | 1617 | 90 | 247 | 39 | 4454 |
+| 90d | 2026-08-31 | 19 | 1709 | 90 | 305 | 41 | 5568 |
+| last180d | 2026-06-02 | 19 | 1750 | 90 | 311 | 41 | 6694 |
+| 360d | 2025-12-04 | 25 | 1755 | 90 | 334 | 41 | 6941 |
+| last720d | 2024-12-09 | 58 | 1766 | 90 | 371 | 42 | 7462 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for tuios lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:33:38Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:08:06Z._
