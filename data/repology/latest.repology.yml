@@ -107,6 +107,18 @@
     - kristoffer.pbs@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: tuios
+  visiblename: tuios
+  version: 0.13.3
+  origversion: null
+  status: newest
+  summary: Terminal-based window manager
+  maintainers:
+    - kristoffer.pbs@gmail.com
+    - happy.plan4249@valkor.net
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: tuios
   visiblename: tuios
