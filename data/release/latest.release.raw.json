@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6263,
       "digest": "sha256:485eea031ac53bd6c06d6cce370e953111bc588aa97b9967e94f168d8350eafe",
-      "download_count": 1716,
+      "download_count": 2085,
       "created_at": "2026-11-16T18:57:30Z",
       "updated_at": "2026-11-16T18:57:30Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3920648,
       "digest": "sha256:b189e6421b71203c01d17e88d34bdfc1f70e9bb1c36257244d9f4331a9131690",
-      "download_count": 37,
+      "download_count": 39,
       "created_at": "2026-11-16T18:43:41Z",
       "updated_at": "2026-11-16T18:43:41Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4253737,
       "digest": "sha256:aa942a40b870c890f37c70a3c691fa8587274a754af4013a890b0427deef825a",
-      "download_count": 133,
+      "download_count": 137,
       "created_at": "2026-11-16T18:43:40Z",
       "updated_at": "2026-11-16T18:43:41Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Linux_x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3852829,
       "digest": "sha256:ba84fd0fed01335fa8b394f771c8ba0e03654129e516aae96fffa5873665faa8",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-11-16T18:43:42Z",
       "updated_at": "2026-11-16T18:43:43Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Windows_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4359540,
       "digest": "sha256:8f07794aacf4dc18caec7d080f8a5cf34488438e3bb5a3d3dc4d445fdd85b28a",
-      "download_count": 87,
+      "download_count": 90,
       "created_at": "2026-11-16T18:43:42Z",
       "updated_at": "2026-11-16T18:43:42Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/sketch_0.13.3_Windows_x86_64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3123638,
       "digest": "sha256:e9f9ac81f46856f39d1db8e4b240c6f666cc1d35c36190982d250ef66fa67f7b",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2026-11-16T18:43:44Z",
       "updated_at": "2026-11-16T18:43:45Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tml_0.13.3_Darwin_arm64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 3393406,
       "digest": "sha256:86e008b7c8f784e870f689fc4593c35798efd0d7ec842646514d09249c4e7a16",
-      "download_count": 77,
+      "download_count": 79,
       "created_at": "2026-11-16T18:43:44Z",
       "updated_at": "2026-11-16T18:43:44Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tml_0.13.3_Linux_x86_64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 1180715,
       "digest": "sha256:706889045d5713549c7ee3fc81e4b3eacfcc0b7afbdeb287295d48be0b642920",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-11-16T18:43:42Z",
       "updated_at": "2026-11-16T18:43:42Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tplot_0.13.3_Linux_arm64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 1294790,
       "digest": "sha256:674c4f0a3fd4831d32a7359f2898aaef40f07d5e57f3a4f68b5a32ea91898050",
-      "download_count": 85,
+      "download_count": 87,
       "created_at": "2026-11-16T18:43:42Z",
       "updated_at": "2026-11-16T18:43:42Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tplot_0.13.3_Linux_x86_64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 1255551,
       "digest": "sha256:38dea0c9fe9b93b1f74d5c680539365995af310f5b3977fe751c5be48195dc8d",
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2026-11-16T18:43:43Z",
       "updated_at": "2026-11-16T18:43:43Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tplot_0.13.3_Windows_x86_64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 23058684,
       "digest": "sha256:32621ca3eac1dcff8a1e973435c641f7bfaa24e035899dace9176f13528a74d5",
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2026-11-16T18:43:37Z",
       "updated_at": "2026-11-16T18:43:39Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-ghostty_0.13.3_Linux_arm64.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 25205857,
       "digest": "sha256:ae45878f8018c33c8c135389b4b097fb1381e8868409d87e2eb1ed316ddbb20e",
-      "download_count": 113,
+      "download_count": 115,
       "created_at": "2026-11-16T18:43:37Z",
       "updated_at": "2026-11-16T18:43:39Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-ghostty_0.13.3_Linux_x86_64.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 19440134,
       "digest": "sha256:d71a71f97a0e1bb0e65b9d92b1dd8d3dec8ef7c4562937dab01240ceb090426d",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-11-16T18:43:40Z",
       "updated_at": "2026-11-16T18:43:41Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-ghostty_0.13.3_Windows_arm64.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 11002,
       "digest": "sha256:c2fe5e5e15adbb70a997ffc06b376aea7151ff8d1b6f080a8e29e1eafa45e2dd",
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2026-11-16T18:43:46Z",
       "updated_at": "2026-11-16T18:43:46Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-plugins_0.13.3.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 23051039,
       "digest": "sha256:9eac9a4e60abfd7d4c82d99791bcddf96989c7b23f2dcc87fdab5fe1f6b603f0",
-      "download_count": 71,
+      "download_count": 73,
       "created_at": "2026-11-16T18:43:33Z",
       "updated_at": "2026-11-16T18:43:34Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Darwin_arm64.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 24300403,
       "digest": "sha256:bcfb25fcb12947f5312281e134499f2fd561991cf47f3b63d5210a6157fe2e3e",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-16T18:43:37Z",
       "updated_at": "2026-11-16T18:43:39Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Darwin_x86_64.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 22195600,
       "digest": "sha256:1649d81fa97165eb2801d274c6bc721ae8c04adec629fd3a7b2b00af433bc5f6",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-16T18:43:31Z",
       "updated_at": "2026-11-16T18:43:32Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Freebsd_arm64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 22265870,
       "digest": "sha256:33e3cb960490810d94b52d43e8ca39dafc93d0039d41f338b967f2050dd88f7a",
-      "download_count": 55,
+      "download_count": 60,
       "created_at": "2026-11-16T18:43:35Z",
       "updated_at": "2026-11-16T18:43:36Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Linux_arm64.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 22842835,
       "digest": "sha256:62d823b719cda234f7525a7cab7bb8887164f57dc36c7c824435a3f3abdff64d",
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2026-11-16T18:43:33Z",
       "updated_at": "2026-11-16T18:43:34Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Linux_i386.tar.gz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 23920633,
       "digest": "sha256:209531f847fdebeee8998ccab00140b6d254218210f452e30bdb770e93a4c1ca",
-      "download_count": 195,
+      "download_count": 199,
       "created_at": "2026-11-16T18:43:31Z",
       "updated_at": "2026-11-16T18:43:33Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios-web_0.13.3_Linux_x86_64.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 19266745,
       "digest": "sha256:58711bd01d5d5a47eb0f7fb5da6ea9332699f51245c4c177412ba06a564fac78",
-      "download_count": 33,
+      "download_count": 38,
       "created_at": "2026-11-16T18:43:30Z",
       "updated_at": "2026-11-16T18:43:31Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Android_arm64.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 19124278,
       "digest": "sha256:868e62d9a9a710c33eafb453ca7fc41b72acbc871e3023cd5e7d9b8ea3a6dd45",
-      "download_count": 163,
+      "download_count": 168,
       "created_at": "2026-11-16T18:43:28Z",
       "updated_at": "2026-11-16T18:43:29Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Darwin_arm64.tar.gz"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 20005317,
       "digest": "sha256:55b9f2d829126b147b96916c77ea19442e2c3100b78dececfe480b5effb0b7e5",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-16T18:43:29Z",
       "updated_at": "2026-11-16T18:43:30Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Freebsd_x86_64.tar.gz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 18350946,
       "digest": "sha256:e8031f3653766480a4c9da05b57d5ec331b31c022284926126b8dea0f3521225",
-      "download_count": 218,
+      "download_count": 224,
       "created_at": "2026-11-16T18:43:26Z",
       "updated_at": "2026-11-16T18:43:27Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Linux_arm64.tar.gz"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 19093920,
       "digest": "sha256:b1a15632f90004c54d4d4b6484468bb725c867c9da8ed40d0f8d01eabbd9e050",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-11-16T18:43:30Z",
       "updated_at": "2026-11-16T18:43:31Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Linux_armv7.tar.gz"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 18898447,
       "digest": "sha256:751ac74ae0d5e6ba3190d66259ed2d508316fb2be21f54cb326cb52fd24e1bfa",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2026-11-16T18:43:24Z",
       "updated_at": "2026-11-16T18:43:26Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Linux_i386.tar.gz"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 20084527,
       "digest": "sha256:7bf679bf35c5585f4f4a21aa3f9e9a270c5143f19c6c0c15c851e4cb149e724c",
-      "download_count": 3633,
+      "download_count": 3900,
       "created_at": "2026-11-16T18:43:26Z",
       "updated_at": "2026-11-16T18:43:27Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Linux_x86_64.tar.gz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 18285252,
       "digest": "sha256:7dfca369155cd05d95872bb56fef6a2f0bc92dcdce4161dd882f0cfc361eab0a",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-16T18:43:24Z",
       "updated_at": "2026-11-16T18:43:26Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Openbsd_arm64.tar.gz"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 20205006,
       "digest": "sha256:0c1217af004fbb2d5b1867cb16bcf1f75dde7e35b371826dbcfb68e4967c084f",
-      "download_count": 371,
+      "download_count": 385,
       "created_at": "2026-11-16T18:43:28Z",
       "updated_at": "2026-11-16T18:43:29Z",
       "browser_download_url": "https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Windows_x86_64.tar.gz"
