@@ -14,15 +14,15 @@ x install tuios
 
 ## Code insight
 
-Total: **1,349,928** lines of code across **7296** files in the top 5 languages.
+Total: **1,370,276** lines of code across **7419** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,254,862 | 106,136 | 107,462 | 6796 |
-| Json | 55,000 | 0 | 0 | 387 |
-| Lua | 7,928 | 1,053 | 403 | 5 |
-| Sh | 7,251 | 2,141 | 705 | 91 |
-| Rust | 6,193 | 27 | 597 | 17 |
+| Go | 1,273,255 | 107,103 | 108,830 | 6909 |
+| Json | 55,110 | 0 | 0 | 395 |
+| Lua | 8,362 | 1,105 | 423 | 5 |
+| Sh | 7,554 | 2,191 | 715 | 92 |
+| Rust | 6,459 | 33 | 627 | 18 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,349,928** lines of code across **7296** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.3` (2026-11-16)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 63
 
 ## Popularity
 
-- **Stars**: 7,001 · **Forks**: 362 · **Open issues**: 449 · **Contributors**: 91
+- **Stars**: 7,009 · **Forks**: 362 · **Open issues**: 449 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2216 · **Open PRs**: 23 · **Closed issues**: 429 · **Open issues**: 20 · **Commits**: 9762
+- **Releases**: 58 · **Merged PRs**: 2216 · **Open PRs**: 9 · **Closed issues**: 429 · **Open issues**: 20 · **Commits**: 9993
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 648 | 22 | 61 | 10 | 1989 |
-| last60d | 2026-10-20 | 7 | 1562 | 23 | 221 | 16 | 4776 |
-| 90d | 2026-09-20 | 19 | 2151 | 23 | 322 | 18 | 7548 |
-| last180d | 2026-06-22 | 19 | 2200 | 23 | 369 | 19 | 8918 |
-| 360d | 2025-12-24 | 23 | 2205 | 23 | 383 | 19 | 9148 |
-| last720d | 2024-12-29 | 58 | 2216 | 23 | 429 | 20 | 9762 |
+| 30d | 2026-11-20 | 0 | 628 | 9 | 59 | 9 | 1793 |
+| last60d | 2026-10-21 | 7 | 1541 | 9 | 218 | 16 | 4287 |
+| 90d | 2026-09-21 | 19 | 2151 | 9 | 322 | 18 | 7058 |
+| last180d | 2026-06-23 | 19 | 2200 | 9 | 369 | 19 | 9101 |
+| 360d | 2025-12-25 | 23 | 2205 | 9 | 383 | 19 | 9318 |
+| last720d | 2024-12-30 | 58 | 2216 | 9 | 429 | 20 | 9993 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for tuios lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:56:09Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:44:42Z._
