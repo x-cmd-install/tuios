@@ -131,3 +131,15 @@
     - happy.plan4249@valkor.net
   licenses:
     - MIT
+- repo: vaur
+  srcname: tuios-bin
+  binname: tuios-bin
+  visiblename: tuios-bin
+  version: 0.13.3
+  origversion: 0.13.3-1
+  status: newest
+  summary: Terminal UI Operating System - A terminal-based window manager with tmux-style keybindings
+  maintainers:
+    - gaurav-gosain@aur
+  licenses:
+    - MIT
