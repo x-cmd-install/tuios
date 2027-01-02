@@ -32,7 +32,7 @@
   visiblename: tuios
   version: 0.13.3
   origversion: 0.13.3-alt1
-  status: newest
+  status: outdated
   summary: Terminal UI Operating System, a terminal-based window manager
   maintainers:
     - liannnix@altlinux.org
@@ -44,8 +44,8 @@
   srcname: tuios-bin
   binname: tuios-bin
   visiblename: tuios-bin
-  version: 0.13.3
-  origversion: 0.13.3-1
+  version: 0.14.0
+  origversion: 0.14.0-1
   status: newest
   summary: Terminal UI Operating System - A terminal-based window manager with tmux-style keybindings
   maintainers:
@@ -57,14 +57,14 @@
   visiblename: TuiOS
   version: 0.13.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal UI OS (Terminal Multiplexer)
 - repo: freebsd
   srcname: sysutils/tuios
   binname: tuios
   visiblename: sysutils/tuios
-  version: 0.13.3
-  origversion: 0.13.3_1
+  version: 0.14.0
+  origversion: null
   status: newest
   summary: Terminal window manager and multiplexer
   maintainers:
@@ -74,7 +74,7 @@
 - repo: homebrew
   srcname: tuios
   visiblename: tuios
-  version: 0.13.3
+  version: 0.14.0
   origversion: null
   status: newest
   summary: Terminal UI OS (Terminal Multiplexer)
@@ -112,7 +112,7 @@
   visiblename: tuios
   version: 0.13.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal-based window manager
   maintainers:
     - kristoffer.pbs@gmail.com
@@ -124,7 +124,7 @@
   visiblename: tuios
   version: 0.13.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal-based window manager
   maintainers:
     - kristoffer.pbs@gmail.com
@@ -137,7 +137,7 @@
   visiblename: tuios-bin
   version: 0.13.3
   origversion: 0.13.3-1
-  status: newest
+  status: outdated
   summary: Terminal UI Operating System - A terminal-based window manager with tmux-style keybindings
   maintainers:
     - gaurav-gosain@aur
